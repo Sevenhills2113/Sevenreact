@@ -1,0 +1,10 @@
+
+.chart-container {
+  width: 80%;        /* control chart width */
+  max-width: 800px;  /* prevent it from stretching too wide */
+  margin: 40px auto; /* center horizontally with spacing */
+  padding: 20px;     /* inner spacing */
+  background: #f9f9f9; /* light background */
+  border-radius: 10px; /* rounded corners */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* subtle shadow */
+}

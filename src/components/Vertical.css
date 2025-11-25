@@ -1,0 +1,19 @@
+.chart-container {
+  width: 40%;        /* control chart width */
+  max-width: 300px;  /* prevent it from stretching too wide */
+  margin: 40px auto; /* center horizontally with spacing */
+  padding: 10px;     /* inner spacing */
+  background: #2a3c3b; /* light background */
+  border-radius: 10px; /* rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.545); /* subtle shadow */
+  margin-right: 5px;
+}
+.Pie-chart-container {
+  width: 200px;
+  margin: 40px auto;
+  padding: 15px;
+  background: #313f40;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-right: 5px;
+}
